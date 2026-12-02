@@ -25,10 +25,10 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.15.0",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
     "globals": "^17.14.0",
-    "mqtt-packet": "^9.0.2",
+    "mqtt-packet": "^10.0.0",
     "prettier": "^3.10.1"
   },
   "license": "Apache-2.0"
