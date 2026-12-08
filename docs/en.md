@@ -143,3 +143,5 @@ shutoff: it stays behind the option of the protect mode.
   (nothing is made up between two messages).
 - A device type the hub announces and the integration does not know is ignored (counted
   in the status).
+
+DROP and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.

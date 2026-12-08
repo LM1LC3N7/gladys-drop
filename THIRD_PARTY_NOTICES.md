@@ -62,3 +62,5 @@ the data of `test/fixtures/drop.js`. No code of it is copied.
 author: the virtual and real clocks of the tests (commit `f8f5301`) and the
 self-signed test certificates with their keys, made for the tests only
 (commit `b224c57`).
+
+DROP and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.

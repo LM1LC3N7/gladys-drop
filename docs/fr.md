@@ -145,3 +145,5 @@ Absent n'est pas une coupure : cela reste derrière l'option du mode de protecti
   n'est inventé entre deux messages).
 - Un type d'appareil que le hub annonce et que l'intégration ne connaît pas est ignoré
   (compté dans le statut).
+
+DROP et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec leur titulaire ni approuvée par leur titulaire.

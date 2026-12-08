@@ -179,6 +179,7 @@ life-remaining` (core 4.86+).
   message dropped by Mosquitto (`maximumPacketSize`) without a disconnection,
   a wrong password refused once and never tried again (1 refusal in the
   broker log over 12 s).
+- 2026-12-08 — Logo: not found; https://dropconnect.com/ answers HTTP 403 (bot protection) and https://chandlersystems.com/ is an empty placeholder page (one GIF), so no logo, terms or holder could be read; 'their respective owner'.
 
 ## To check on a real hub
 
